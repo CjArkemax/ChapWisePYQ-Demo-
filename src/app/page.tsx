@@ -63,15 +63,7 @@ export default function WelcomePage() {
           <h1 className="text-headline-lg font-bold tracking-tight text-primary">
             Chapter Wise PYQ (Demo)
           </h1>
-          <p className="flex items-center justify-center gap-1.5 text-muted-foreground text-body-lg">
-            <span>Class 12 Physics</span>
-            <span className="text-muted-foreground/40">•</span>
-            <span>30 Questions</span>
-            <span className="text-muted-foreground/40">•</span>
-            <span className="flex items-center gap-1">
-              <Clock className="h-4 w-4" /> 40 mins
-            </span>
-          </p>
+         
         </div>
 
 
@@ -97,7 +89,7 @@ export default function WelcomePage() {
             onClick={handleStart}
             disabled={!inputemail.trim() || isLoading}
           >
-            {isLoading ? 'Starting...' : 'Start Test'}
+            {isLoading ? 'Logging in...' : 'Log In'}
           </Button>
         </div>
 

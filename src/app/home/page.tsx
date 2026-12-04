@@ -20,6 +20,10 @@ const QUESTION_COUNT: Record<string, number> = {
   'ray-optics': 30,
   'motion-straight-line': 11,
   'electrostatics': 30,
+  'matrices': 35,
+  'determinants': 30,
+  'units-and-measurements': 9,
+  'human-health-and-disease': 30,
 };
 
 const scoreTone = (score: number, total: number) => {

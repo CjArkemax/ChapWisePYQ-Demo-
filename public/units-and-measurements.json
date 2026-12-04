@@ -1,0 +1,155 @@
+[
+  {
+    "id": "UM-KCET-PHY-2026-Q1",
+    "question": "Match the physical quantities given in List-I with dimensions expressed in terms of mass (M), length (L), time (T) and electric current (A) given in List-II.\n\nList-I: (a) Torque, (b) Gravitational constant, (c) Capacitance, (d) Planck's constant.\n\nList-II: (i) $[M^{-1} L^{-2} T^{4} A^{2}]$, (ii) $[M^{1} L^{2} T^{-1}]$, (iii) $[M^{-1} L^{3} T^{-2}]$, (iv) $[M^{1} L^{2} T^{-2}]$.",
+    "imageUrl": null,
+    "options": [
+      "a - iv, b - ii, c - iii, d - i",
+      "a - iv, b - iii, c - i, d - ii",
+      "a - iv, b - i, c - iii, d - ii",
+      "a - ii, b - i, c - iii, d - iv"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1 (Torque): Torque = Force $\\times$ distance, so $[\\text{Torque}] = [M L T^{-2}][L] = [M^{1} L^{2} T^{-2}]$. So a $\\to$ iv.\n\nStep 2 (Gravitational constant): From $F = \\frac{G m_{1} m_{2}}{r^{2}}$, $G = \\frac{F r^{2}}{m_{1} m_{2}}$, so $[G] = \\frac{[M L T^{-2}][L^{2}]}{[M^{2}]} = [M^{-1} L^{3} T^{-2}]$. So b $\\to$ iii.\n\nStep 3 (Capacitance): $C = \\frac{Q}{V}$ with $[Q] = [A T]$ and $[V] = \\frac{\\text{Work}}{\\text{Charge}} = \\frac{[M L^{2} T^{-2}]}{[A T]} = [M L^{2} T^{-3} A^{-1}]$. So $[C] = \\frac{[A T]}{[M L^{2} T^{-3} A^{-1}]} = [M^{-1} L^{-2} T^{4} A^{2}]$, and c $\\to$ i.\n\nStep 4 (Planck's constant): From $E = h \\nu$, $h = \\frac{E}{\\nu}$, so $[h] = \\frac{[M L^{2} T^{-2}]}{[T^{-1}]} = [M^{1} L^{2} T^{-1}]$. So d $\\to$ ii.\n\nTherefore, the matching is a - iv, b - iii, c - i, d - ii, which is option B.",
+    "difficulty": "medium",
+    "concept": "Dimensional Formulae",
+    "year": 2026,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "UM-KCET-PHY-2025-Q2",
+    "question": "Which of the following expression can be deduced on the basis of dimensional analysis? (All symbols have their usual meanings)",
+    "imageUrl": null,
+    "options": [
+      "$x = A \\cos \\omega t$",
+      "$N = N_{0} e^{-\\lambda t}$",
+      "$F = 6\\pi \\eta r v$",
+      "$s = u t + \\frac{1}{2} a t^{2}$"
+    ],
+    "correctOption": 2,
+    "explanation": "Step 1: Assume the drag force depends on the viscosity $\\eta$, radius $r$ and speed $v$ as $F \\propto \\eta^{a} r^{b} v^{c}$.\n\nStep 2: Write the dimensions: $[F] = [M L T^{-2}]$, $[\\eta] = [M L^{-1} T^{-1}]$, $[r] = [L]$, $[v] = [L T^{-1}]$. So $[M L T^{-2}] = [M L^{-1} T^{-1}]^{a} [L]^{b} [L T^{-1}]^{c}$.\n\nStep 3: Equate the powers. For M, $a = 1$. For T, $-a - c = -2$, so $c = 1$. For L, $-a + b + c = 1$, so $b = 1$.\n\nStep 4: Hence $F = K \\eta r v$, where $K$ is a dimensionless constant (Stokes' solution gives $K = 6\\pi$). Dimensional analysis gives this power-law form, so option C is the one that follows from it.\n\nStep 5: Options A and B are cosine and exponential functions of a dimensionless argument, and option D contains the numerical factor $\\frac{1}{2}$. Dimensional analysis alone cannot give these forms or factors.",
+    "difficulty": "medium",
+    "concept": "Dimensional Analysis & Principle of Homogeneity",
+    "year": 2025,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "UM-KCET-PHY-2024-Q3",
+    "question": "Dimensional formula for activity of a radioactive substance is",
+    "imageUrl": null,
+    "options": [
+      "$[M^{0} L^{1} T^{-1}]$",
+      "$[M^{0} L^{-1} T^{0}]$",
+      "$[M^{0} L^{0} T^{-1}]$",
+      "$[M^{-1} L^{0} T^{0}]$"
+    ],
+    "correctOption": 2,
+    "explanation": "Step 1: Activity is the number of disintegrations per unit time, $R = \\frac{dN}{dt}$.\n\nStep 2: The number of disintegrations $N$ is a pure number (dimensionless), so $[R] = \\frac{1}{[T]} = [M^{0} L^{0} T^{-1}]$.\n\nStep 3: It is independent of mass ($M^{0}$) and length ($L^{0}$) and depends only on inverse time ($T^{-1}$).\n\nHence option C is correct.",
+    "difficulty": "easy",
+    "concept": "Dimensional Formulae",
+    "year": 2024,
+    "est_time_seconds": 30
+  },
+  {
+    "id": "UM-KCET-PHY-2023-Q4",
+    "question": "The true length of a wire is $3.678\\,\\text{cm}$. When the length of this wire is measured using instrument $A$, the length of the wire is $3.5\\,\\text{cm}$. When the length of the wire is measured using instrument $B$, it is found to have length $3.38\\,\\text{cm}$. Then, the",
+    "imageUrl": null,
+    "options": [
+      "measurement with $A$ is more accurate and precise.",
+      "measurement with $A$ is more accurate while measurement with $B$ is more precise.",
+      "measurement with $B$ is more accurate and precise.",
+      "measurement with $A$ is more precise while measurement with $B$ is more constant."
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1 (Accuracy): Accuracy means closeness to the true value $l_{0} = 3.678\\,\\text{cm}$. The error of $A$ is $|3.678 - 3.5| = 0.178\\,\\text{cm}$ and the error of $B$ is $|3.678 - 3.38| = 0.298\\,\\text{cm}$. Since $A$ is closer to the true value, $A$ is more accurate.\n\nStep 2 (Precision): Precision depends on the resolution of the instrument. $B$ reads up to two decimal places ($3.38$), while $A$ reads only up to one decimal place ($3.5$). So $B$ is more precise.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "Accuracy, Precision & Errors in Measurement",
+    "year": 2023,
+    "est_time_seconds": 45
+  },
+  {
+    "id": "UM-KCET-PHY-2022-Q5",
+    "question": "The Vernier scale of a travelling microscope has 50 divisions which coincides with 49 main scale divisions. If each main scale division is $0.5\\,\\text{mm}$, then the least count of the microscope is",
+    "imageUrl": null,
+    "options": [
+      "$0.5\\,\\text{mm}$",
+      "$0.01\\,\\text{mm}$",
+      "$0.5\\,\\text{cm}$",
+      "$0.01\\,\\text{cm}$"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: 50 Vernier divisions (VSD) coincide with 49 main scale divisions (MSD), so $1\\,\\text{VSD} = \\frac{49}{50}\\,\\text{MSD}$.\n\nStep 2: Least count = $1\\,\\text{MSD} - 1\\,\\text{VSD} = \\left(1 - \\frac{49}{50}\\right)\\text{MSD} = \\frac{1}{50}\\,\\text{MSD}$.\n\nStep 3: This is the same as $\\frac{\\text{value of one MSD}}{\\text{number of Vernier divisions}}$. With $1\\,\\text{MSD} = 0.5\\,\\text{mm}$, Least Count $= \\frac{0.5\\,\\text{mm}}{50} = 0.01\\,\\text{mm}$.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "Measuring Instruments - Vernier Calipers & Least Count",
+    "year": 2022,
+    "est_time_seconds": 50
+  },
+  {
+    "id": "UM-KCET-PHY-2020-Q6",
+    "question": "A cylindrical wire has a mass $(0.3 \\pm 0.003)\\,\\text{g}$, radius $(0.5 \\pm 0.005)\\,\\text{mm}$ and length $(6 \\pm 0.06)\\,\\text{cm}$. The maximum percentage error in the measurement of its density is",
+    "imageUrl": null,
+    "options": [
+      "$1\\%$",
+      "$2\\%$",
+      "$3\\%$",
+      "$4\\%$"
+    ],
+    "correctOption": 3,
+    "explanation": "Step 1: Density of the cylinder is $\\rho = \\frac{\\text{Mass}}{\\text{Volume}} = \\frac{m}{\\pi r^{2} l}$.\n\nStep 2: The maximum fractional error is $\\frac{\\Delta \\rho}{\\rho} = \\frac{\\Delta m}{m} + \\frac{2\\Delta r}{r} + \\frac{\\Delta l}{l}$ (the power of $r$ is 2, so its error is doubled).\n\nStep 3: Compute each term as a percentage. $\\frac{\\Delta m}{m} \\times 100 = \\frac{0.003}{0.3} \\times 100 = 1\\%$. $\\frac{\\Delta r}{r} \\times 100 = \\frac{0.005}{0.5} \\times 100 = 1\\%$, which becomes $2\\%$ after doubling. $\\frac{\\Delta l}{l} \\times 100 = \\frac{0.06}{6} \\times 100 = 1\\%$.\n\nStep 4: Total $= 1 + 2 + 1 = 4\\%$.\n\nHence option D is correct.",
+    "difficulty": "medium",
+    "concept": "Errors in Measurement - Percentage Error",
+    "year": 2020,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "UM-KCET-PHY-2019-Q7",
+    "question": "If $P$, $Q$ and $R$ are physical quantities having different dimensions, which of the following combinations can never be a meaningful quantity?",
+    "imageUrl": null,
+    "options": [
+      "$\\frac{P - Q}{R}$",
+      "$P Q - R$",
+      "$\\frac{P Q}{R}$",
+      "$\\frac{P R - Q^{2}}{R}$"
+    ],
+    "correctOption": 0,
+    "explanation": "Step 1: By the principle of homogeneity, only quantities with the same dimensions can be added or subtracted.\n\nStep 2: $P$ and $Q$ have different dimensions, so $P - Q$ can never be meaningful. Hence $\\frac{P - Q}{R}$ can never be a meaningful quantity.\n\nStep 3: The other options can be meaningful for suitable quantities. $PQ - R$ works if $PQ$ and $R$ have the same dimensions. $\\frac{PQ}{R}$ is only a product and a ratio. $PR - Q^{2}$ works if $PR$ and $Q^{2}$ have the same dimensions.\n\nHence option A is correct.",
+    "difficulty": "easy",
+    "concept": "Dimensional Analysis & Principle of Homogeneity",
+    "year": 2019,
+    "est_time_seconds": 45
+  },
+  {
+    "id": "UM-KCET-PHY-2018-Q8",
+    "question": "The dimensions of the ratio of magnetic flux $(\\phi)$ and permeability $(\\mu)$ are",
+    "imageUrl": null,
+    "options": [
+      "$[M^{0} L^{1} T^{0} A^{1}]$",
+      "$[M^{0} L^{-3} T^{0} A^{1}]$",
+      "$[M^{0} L^{1} T^{1} A^{-1}]$",
+      "$[M^{0} L^{2} T^{0} A^{1}]$"
+    ],
+    "correctOption": 0,
+    "explanation": "Step 1 (Magnetic flux): $\\phi = B \\times \\text{Area}$. Since $B = \\frac{F}{I L}$, $[B] = \\frac{[M L T^{-2}]}{[A][L]} = [M T^{-2} A^{-1}]$. So $[\\phi] = [M T^{-2} A^{-1}][L^{2}] = [M L^{2} T^{-2} A^{-1}]$.\n\nStep 2 (Permeability): The force per unit length between two currents is $\\frac{F}{L} = \\frac{\\mu I_{1} I_{2}}{2\\pi d}$, so $[\\mu] = \\frac{[M L T^{-2}]}{[A^{2}]} = [M L T^{-2} A^{-2}]$.\n\nStep 3 (Ratio): $\\frac{[\\phi]}{[\\mu]} = \\frac{[M L^{2} T^{-2} A^{-1}]}{[M L T^{-2} A^{-2}]} = [M^{0} L^{1} T^{0} A^{1}]$.\n\nHence option A is correct.",
+    "difficulty": "medium",
+    "concept": "Dimensional Formulae",
+    "year": 2018,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "UM-KCET-PHY-2017-Q9",
+    "question": "A substance of mass $49.53\\,\\text{g}$ occupies $1.5\\,\\text{cm}^{3}$ of volume. The density of the substance (in $\\text{gcm}^{-3}$) with correct number of significant figures is",
+    "imageUrl": null,
+    "options": [
+      "$3.3$",
+      "$3.300$",
+      "$3.302$",
+      "$33.0$"
+    ],
+    "correctOption": 3,
+    "explanation": "Step 1: Density $\\rho = \\frac{m}{V} = \\frac{49.53\\,\\text{g}}{1.5\\,\\text{cm}^{3}} \\approx 33.02\\,\\text{g/cm}^{3}$.\n\nStep 2: The mass $49.53\\,\\text{g}$ has 4 significant figures and the volume $1.5\\,\\text{cm}^{3}$ has 2 significant figures. In division, the answer keeps as many significant figures as the least precise value, which is 2.\n\nStep 3: Rounded to 2 significant figures, the density is $33\\,\\text{g/cm}^{3}$.\n\nStep 4: Options A, B and C have the wrong magnitude ($\\approx 3.3$). Of the given options, only $33.0$ has the correct magnitude, so it is the intended answer, option D.",
+    "difficulty": "medium",
+    "concept": "Significant Figures",
+    "year": 2017,
+    "est_time_seconds": 60
+  }
+]

@@ -43,6 +43,18 @@ export const CHAPTERS: Chapter[] = [
     jsonPath: '/determinants.json', 
     timeLimitMinutes: 40 
   },
+  {
+    id: 'units-and-measurements',
+    title: 'Units and Measurements',
+    jsonPath: '/units-and-measurements.json',
+    timeLimitMinutes: 15,
+  },
+  {
+    id : 'human-health-and-disease',
+    title: 'Human Health and Disease',
+    jsonPath: '/human-health-and-disease.json',
+    timeLimitMinutes: 20,
+  }
 ];
 
 export function getChapterById(

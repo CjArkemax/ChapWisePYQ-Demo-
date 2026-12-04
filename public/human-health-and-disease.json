@@ -1,0 +1,513 @@
+
+[
+  {
+    "id": "HHD-KCET-2026-Q1",
+    "question": "Which of the following diseases is caused by a protozoan?",
+    "imageUrl": null,
+    "options": [
+      "Typhoid",
+      "Pneumonia",
+      "Malaria",
+      "Common cold"
+    ],
+    "correctOption": 2,
+    "explanation": "Malaria is caused by the protozoan parasite Plasmodium. Typhoid is caused by the bacterium Salmonella typhi, pneumonia can be caused by bacteria such as Streptococcus pneumoniae, and common cold is caused by viruses such as rhinoviruses. Hence, option C is correct.",
+    "difficulty": "easy",
+    "concept": "Common Human Diseases - Causative Organisms",
+    "year": null,
+    "est_time_seconds": 30
+  },
+  {
+    "id": "HHD-KCET-2026-Q2",
+    "question": "The infective stage of Plasmodium that enters the human body through the bite of an infected female Anopheles mosquito is",
+    "imageUrl": null,
+    "options": [
+      "Merozoite",
+      "Sporozoite",
+      "Gametocyte",
+      "Trophozoite"
+    ],
+    "correctOption": 1,
+    "explanation": "The infected female Anopheles mosquito injects sporozoites into the human bloodstream during a bite. These sporozoites reach the liver and multiply within liver cells. They subsequently enter red blood cells and continue their life cycle. Hence, option B is correct.",
+    "difficulty": "easy",
+    "concept": "Malaria - Life Cycle of Plasmodium",
+    "year": null,
+    "est_time_seconds": 40
+  },
+  {
+    "id": "HHD-KCET-2026-Q3",
+    "question": "Which of the following acts as a physiological barrier of innate immunity in the human body?",
+    "imageUrl": null,
+    "options": [
+      "Skin",
+      "Mucus coating of the respiratory tract",
+      "Acid in the stomach",
+      "Phagocytic cells"
+    ],
+    "correctOption": 2,
+    "explanation": "Innate immunity includes four types of barriers: physical, physiological, cellular and cytokine barriers. Skin acts as a physical barrier, mucus acts as a physical barrier, stomach acid acts as a physiological barrier, and phagocytic cells act as a cellular barrier. Hence, option C is correct.",
+    "difficulty": "easy",
+    "concept": "Innate Immunity - Types of Barriers",
+    "year": null,
+    "est_time_seconds": 45
+  },
+  {
+    "id": "HHD-KCET-2026-Q4",
+    "question": "Which of the following immunoglobulins is most abundant in human colostrum and provides passive immunity to the newborn?",
+    "imageUrl": null,
+    "options": [
+      "IgA",
+      "IgE",
+      "IgM",
+      "IgG"
+    ],
+    "correctOption": 0,
+    "explanation": "Colostrum, the yellowish fluid secreted during the initial days of lactation, contains abundant IgA antibodies. These antibodies provide passive immunity to the newborn and protect against infections. Hence, option A is correct.",
+    "difficulty": "easy",
+    "concept": "Acquired Immunity - Passive Immunity",
+    "year": null,
+    "est_time_seconds": 40
+  },
+  {
+    "id": "HHD-KCET-2026-Q5",
+    "question": "Which of the following cells are primarily responsible for the production of antibodies in the human body?",
+    "imageUrl": null,
+    "options": [
+      "T-lymphocytes",
+      "B-lymphocytes",
+      "Macrophages",
+      "Neutrophils"
+    ],
+    "correctOption": 1,
+    "explanation": "B-lymphocytes are responsible for humoral immunity. When activated by an antigen, they differentiate into plasma cells that produce antibodies. T-lymphocytes are mainly involved in cell-mediated immunity. Hence, option B is correct.",
+    "difficulty": "easy",
+    "concept": "Acquired Immunity - Humoral Immunity",
+    "year": null,
+    "est_time_seconds": 35
+  },
+  {
+    "id": "HHD-KCET-2026-Q6",
+    "question": "Which of the following diseases is transmitted through contaminated food and water and is caused by Salmonella typhi?",
+    "imageUrl": null,
+    "options": [
+      "Malaria",
+      "Typhoid",
+      "Amoebiasis",
+      "Ascariasis"
+    ],
+    "correctOption": 1,
+    "explanation": "Typhoid is caused by the bacterium Salmonella typhi. It spreads through contaminated food and water. Its symptoms include sustained high fever, weakness, stomach pain, constipation, headache and loss of appetite. Hence, option B is correct.",
+    "difficulty": "easy",
+    "concept": "Common Human Diseases - Typhoid",
+    "year": null,
+    "est_time_seconds": 35
+  },
+  {
+    "id": "HHD-KCET-2026-Q7",
+    "question": "Which of the following viruses is responsible for causing AIDS?",
+    "imageUrl": null,
+    "options": [
+      "Human Papillomavirus",
+      "Hepatitis B virus",
+      "Human Immunodeficiency Virus",
+      "Influenza virus"
+    ],
+    "correctOption": 2,
+    "explanation": "AIDS (Acquired Immunodeficiency Syndrome) is caused by Human Immunodeficiency Virus (HIV), a retrovirus. HIV attacks the immune system, particularly helper T-lymphocytes, progressively weakening the body's ability to fight infections. Hence, option C is correct.",
+    "difficulty": "easy",
+    "concept": "AIDS - Causative Agent",
+    "year": null,
+    "est_time_seconds": 30
+  },
+  {
+    "id": "HHD-KCET-2026-Q8",
+    "question": "Which of the following is NOT a common symptom of pneumonia?",
+    "imageUrl": null,
+    "options": [
+      "Fever",
+      "Chills",
+      "Difficulty in breathing",
+      "Excessive urination"
+    ],
+    "correctOption": 3,
+    "explanation": "Pneumonia is an infection of the lungs in which the alveoli become filled with fluid, causing difficulty in breathing. Common symptoms include fever, chills, cough and headache. Excessive urination is not a characteristic symptom of pneumonia. Hence, option D is correct.",
+    "difficulty": "easy",
+    "concept": "Common Human Diseases - Pneumonia",
+    "year": null,
+    "est_time_seconds": 35
+  },
+  {
+    "id": "HHD-KCET-2026-Q9",
+    "question": "Which of the following substances is commonly used to induce sleep and is classified as a depressant?",
+    "imageUrl": null,
+    "options": [
+      "Cocaine",
+      "Heroin",
+      "Barbiturates",
+      "Amphetamines"
+    ],
+    "correctOption": 2,
+    "explanation": "Barbiturates are drugs that act as depressants and are commonly used as sedatives and sleep-inducing agents. They depress the central nervous system and can produce effects such as relaxation and sleepiness. Hence, option C is correct.",
+    "difficulty": "easy",
+    "concept": "Drugs and Alcohol Abuse - Depressants",
+    "year": null,
+    "est_time_seconds": 40
+  },
+  {
+    "id": "HHD-KCET-2026-Q10",
+    "question": "Which of the following is a characteristic feature of cancer cells?",
+    "imageUrl": null,
+    "options": [
+      "Controlled cell division",
+      "Loss of contact inhibition",
+      "Permanent cell differentiation",
+      "Complete dependence on growth signals"
+    ],
+    "correctOption": 1,
+    "explanation": "Normal cells generally exhibit contact inhibition, which prevents uncontrolled cell growth when they come into contact with neighbouring cells. Cancer cells lose this property and continue dividing uncontrollably, forming tumours. Hence, option B is correct.",
+    "difficulty": "easy",
+    "concept": "Cancer - Characteristics of Cancer Cells",
+    "year": null,
+    "est_time_seconds": 45
+  },
+  {
+    "id": "HHD-KCET-2026-Q11",
+    "question": "Which of the following pairs is correctly matched?",
+    "imageUrl": null,
+    "options": [
+      "Amoebiasis - Ascaris lumbricoides",
+      "Ascariasis - Entamoeba histolytica",
+      "Filariasis - Wuchereria bancrofti",
+      "Ringworm - Microsporum only"
+    ],
+    "correctOption": 2,
+    "explanation": "Filariasis is caused by parasitic worms such as Wuchereria bancrofti and Wuchereria malayi. Amoebiasis is caused by Entamoeba histolytica, while ascariasis is caused by Ascaris lumbricoides. Ringworm is caused by several fungi belonging to genera such as Microsporum, Trichophyton and Epidermophyton. Hence, option C is correct.",
+    "difficulty": "medium",
+    "concept": "Common Human Diseases - Disease and Causative Organisms",
+    "year": null,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "HHD-KCET-2026-Q12",
+    "question": "Which of the following statements about acquired immunity is correct?",
+    "imageUrl": null,
+    "options": [
+      "It is present from birth and is non-specific.",
+      "It does not distinguish between different pathogens.",
+      "It is characterised by specificity and memory.",
+      "It is the first line of defence against pathogens."
+    ],
+    "correctOption": 2,
+    "explanation": "Acquired immunity develops after exposure to antigens and is characterised by specificity and memory. It can recognise particular pathogens and produce a stronger secondary immune response upon subsequent exposure. Innate immunity, in contrast, is present from birth and is non-specific. Hence, option C is correct.",
+    "difficulty": "medium",
+    "concept": "Acquired Immunity - Characteristics",
+    "year": null,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "HHD-KCET-2026-Q13",
+    "question": "Which of the following statements correctly describes the secondary immune response?",
+    "imageUrl": null,
+    "options": [
+      "It is slower and weaker than the primary response.",
+      "It occurs only during the first exposure to an antigen.",
+      "It is faster and more intense due to immunological memory.",
+      "It does not involve lymphocytes."
+    ],
+    "correctOption": 2,
+    "explanation": "The secondary immune response occurs when the body encounters the same antigen again. Memory B-cells and T-cells formed during the primary response recognise the antigen quickly and produce a faster and stronger immune response. Hence, option C is correct.",
+    "difficulty": "medium",
+    "concept": "Acquired Immunity - Primary and Secondary Response",
+    "year": null,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "HHD-KCET-2026-Q14",
+    "question": "Which of the following is an example of passive immunity?",
+    "imageUrl": null,
+    "options": [
+      "Production of antibodies after vaccination",
+      "Development of antibodies after recovering from an infection",
+      "Transfer of antibodies from mother to foetus through the placenta",
+      "Activation of memory cells after exposure to an antigen"
+    ],
+    "correctOption": 2,
+    "explanation": "Passive immunity occurs when ready-made antibodies are transferred from one individual to another. The transfer of maternal IgG antibodies through the placenta to the foetus is an example of natural passive immunity. Vaccination and recovery from infections generally produce active immunity. Hence, option C is correct.",
+    "difficulty": "medium",
+    "concept": "Acquired Immunity - Active and Passive Immunity",
+    "year": null,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "HHD-KCET-2026-Q15",
+    "question": "The cell-mediated immune response in humans is primarily carried out by",
+    "imageUrl": null,
+    "options": [
+      "B-lymphocytes",
+      "T-lymphocytes",
+      "Erythrocytes",
+      "Platelets"
+    ],
+    "correctOption": 1,
+    "explanation": "Cell-mediated immunity is mediated by T-lymphocytes. These cells play an important role in recognising and destroying infected or abnormal cells. B-lymphocytes are primarily responsible for humoral immunity through antibody production. Hence, option B is correct.",
+    "difficulty": "medium",
+    "concept": "Acquired Immunity - Cell-Mediated Immunity",
+    "year": null,
+    "est_time_seconds": 55
+  },
+  {
+    "id": "HHD-KCET-2026-Q16",
+    "question": "The primary cells targeted by HIV during the progression of AIDS are",
+    "imageUrl": null,
+    "options": [
+      "Red blood cells",
+      "Helper T-lymphocytes",
+      "Platelets",
+      "Neutrophils"
+    ],
+    "correctOption": 1,
+    "explanation": "HIV primarily infects helper T-lymphocytes, which play a central role in coordinating immune responses. The virus enters these cells and replicates inside them, progressively reducing their number. This weakens the immune system and makes the body vulnerable to opportunistic infections. Hence, option B is correct.",
+    "difficulty": "medium",
+    "concept": "AIDS - Mechanism of Infection",
+    "year": null,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "HHD-KCET-2026-Q17",
+    "question": "Which of the following enzymes is responsible for converting viral RNA into DNA during HIV replication?",
+    "imageUrl": null,
+    "options": [
+      "DNA polymerase",
+      "RNA polymerase",
+      "Reverse transcriptase",
+      "Restriction endonuclease"
+    ],
+    "correctOption": 2,
+    "explanation": "HIV is a retrovirus containing RNA as its genetic material. After entering a host cell, the enzyme reverse transcriptase converts viral RNA into complementary DNA (cDNA). This DNA can integrate into the host genome and direct the production of new viral particles. Hence, option C is correct.",
+    "difficulty": "medium",
+    "concept": "AIDS - HIV Replication",
+    "year": null,
+    "est_time_seconds": 65
+  },
+  {
+    "id": "HHD-KCET-2026-Q18",
+    "question": "Which of the following is an example of an autoimmune disorder?",
+    "imageUrl": null,
+    "options": [
+      "AIDS",
+      "Rheumatoid arthritis",
+      "Malaria",
+      "Typhoid"
+    ],
+    "correctOption": 1,
+    "explanation": "Rheumatoid arthritis is an autoimmune disorder in which the immune system mistakenly attacks the body's own tissues, particularly the joints. AIDS is an immunodeficiency disorder, while malaria and typhoid are infectious diseases. Hence, option B is correct.",
+    "difficulty": "medium",
+    "concept": "Immune System Disorders - Autoimmunity",
+    "year": null,
+    "est_time_seconds": 55
+  },
+  {
+    "id": "HHD-KCET-2026-Q19",
+    "question": "The allergic reaction in the human body is mainly associated with the release of",
+    "imageUrl": null,
+    "options": [
+      "Insulin and glucagon",
+      "Histamine and serotonin",
+      "Thyroxine and adrenaline",
+      "Haemoglobin and fibrinogen"
+    ],
+    "correctOption": 1,
+    "explanation": "Allergic reactions occur when the immune system responds excessively to certain allergens. During this response, chemicals such as histamine and serotonin are released from mast cells. These chemicals produce symptoms such as sneezing, watery eyes and inflammation. Hence, option B is correct.",
+    "difficulty": "medium",
+    "concept": "Immune System Disorders - Allergy",
+    "year": null,
+    "est_time_seconds": 55
+  },
+  {
+    "id": "HHD-KCET-2026-Q20",
+    "question": "Which of the following statements regarding cancer detection is correct?",
+    "imageUrl": null,
+    "options": [
+      "Biopsy is used to detect antibodies against cancer cells.",
+      "A biopsy involves examining a small sample of suspected tissue.",
+      "MRI detects cancer only through blood glucose levels.",
+      "Radiography is used exclusively to detect blood cancers."
+    ],
+    "correctOption": 1,
+    "explanation": "Biopsy involves removing a small sample of suspected tissue and examining it microscopically to identify cancerous cells. Other diagnostic methods include radiography, CT scans, MRI and detection of certain cancer-associated biomarkers. Hence, option B is correct.",
+    "difficulty": "medium",
+    "concept": "Cancer - Detection and Diagnosis",
+    "year": null,
+    "est_time_seconds": 65
+  },
+  {
+    "id": "HHD-KCET-2026-Q21",
+    "question": "Which of the following drugs is obtained from the latex of the poppy plant Papaver somniferum?",
+    "imageUrl": null,
+    "options": [
+      "Cocaine",
+      "Morphine",
+      "Cannabis",
+      "LSD"
+    ],
+    "correctOption": 1,
+    "explanation": "Morphine is an opioid obtained from the latex of the poppy plant Papaver somniferum. It acts as a powerful analgesic and is used medically to relieve severe pain. Cocaine is obtained from the coca plant, while cannabinoids are obtained from Cannabis sativa. Hence, option B is correct.",
+    "difficulty": "medium",
+    "concept": "Drugs and Alcohol Abuse - Opioids",
+    "year": null,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "HHD-KCET-2026-Q22",
+    "question": "Which of the following statements about the spread of HIV is correct?",
+    "imageUrl": null,
+    "options": [
+      "HIV spreads through shaking hands with an infected person.",
+      "HIV spreads through sharing food with an infected person.",
+      "HIV can spread through infected blood transfusion.",
+      "HIV spreads through mosquito bites."
+    ],
+    "correctOption": 2,
+    "explanation": "HIV can spread through unprotected sexual contact, transfusion of contaminated blood, sharing infected needles and from an infected mother to her child during pregnancy, childbirth or breastfeeding. It does not spread through casual physical contact, sharing food or mosquito bites. Hence, option C is correct.",
+    "difficulty": "medium",
+    "concept": "AIDS - Modes of Transmission",
+    "year": null,
+    "est_time_seconds": 55
+  },
+  {
+    "id": "HHD-KCET-2026-Q23",
+    "question": "Which of the following is NOT a correct statement regarding vaccination?",
+    "imageUrl": null,
+    "options": [
+      "Vaccination stimulates the immune system to produce an immune response.",
+      "Vaccination can generate immunological memory.",
+      "Vaccination always provides immediate protection against infection.",
+      "Vaccines may contain weakened or inactivated pathogens or their antigenic components."
+    ],
+    "correctOption": 2,
+    "explanation": "Vaccination stimulates the immune system to develop an immune response and immunological memory. However, protection is not always immediate because the body may require time to produce sufficient antibodies and memory cells. Hence, option C is correct.",
+    "difficulty": "medium",
+    "concept": "Immunity - Vaccination and Immunisation",
+    "year": null,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "HHD-KCET-2026-Q24",
+    "question": "Which of the following statements correctly explains the role of interferons in innate immunity?",
+    "imageUrl": null,
+    "options": [
+      "They destroy red blood cells infected by bacteria.",
+      "They protect neighbouring cells against viral infection.",
+      "They directly produce antibodies against viruses.",
+      "They digest foreign particles through phagocytosis."
+    ],
+    "correctOption": 1,
+    "explanation": "Interferons are proteins released by virus-infected cells. They help protect neighbouring healthy cells from viral infection by inducing an antiviral state. They form part of the cytokine barrier of innate immunity. Hence, option B is correct.",
+    "difficulty": "medium",
+    "concept": "Innate Immunity - Cytokine Barrier",
+    "year": null,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "HHD-KCET-2026-Q25",
+    "question": "Consider the following statements regarding cancer:\n\nStatement I: Benign tumours remain confined to their original location.\n\nStatement II: Malignant tumours can spread to distant organs through metastasis.\n\nChoose the correct option.",
+    "imageUrl": null,
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct."
+    ],
+    "correctOption": 0,
+    "explanation": "Benign tumours generally remain restricted to their original location and do not invade surrounding tissues. Malignant tumours invade nearby tissues and can spread to distant sites through blood or lymph, a process called metastasis. Therefore, both statements are correct. Hence, option A is correct.",
+    "difficulty": "medium",
+    "concept": "Cancer - Benign and Malignant Tumours",
+    "year": null,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "HHD-KCET-2026-Q26",
+    "question": "Which of the following combinations correctly represents the types of innate immunity barriers and their examples?\n\n(a) Physical barrier - Skin\n(b) Physiological barrier - Acid in the stomach\n(c) Cellular barrier - Phagocytes\n(d) Cytokine barrier - Interferons",
+    "imageUrl": null,
+    "options": [
+      "Only (a) and (b)",
+      "Only (a), (b) and (c)",
+      "Only (b), (c) and (d)",
+      "(a), (b), (c) and (d)"
+    ],
+    "correctOption": 3,
+    "explanation": "Innate immunity consists of four major types of barriers. Skin and mucus coating form physical barriers. Acid in the stomach acts as a physiological barrier. Phagocytic cells such as macrophages and neutrophils form the cellular barrier. Interferons form the cytokine barrier. All four combinations are correct. Hence, option D is correct.",
+    "difficulty": "hard",
+    "concept": "Innate Immunity - Classification of Barriers",
+    "year": null,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "HHD-KCET-2026-Q27",
+    "question": "Consider the following statements about the life cycle of Plasmodium:\n\n(a) Sporozoites enter the human body through the bite of an infected female Anopheles mosquito.\n(b) Plasmodium initially multiplies in liver cells.\n(c) Rupture of infected red blood cells releases haemozoin.\n(d) Haemozoin is responsible for the characteristic chill and high fever during malaria.\n\nWhich of the above statements are correct?",
+    "imageUrl": null,
+    "options": [
+      "Only (a) and (b)",
+      "Only (a), (b) and (d)",
+      "Only (b), (c) and (d)",
+      "(a), (b), (c) and (d)"
+    ],
+    "correctOption": 3,
+    "explanation": "Sporozoites enter the human bloodstream through the bite of an infected female Anopheles mosquito. They initially reach liver cells and multiply. The parasite subsequently infects red blood cells. Rupture of infected RBCs releases haemozoin, a toxic substance responsible for the characteristic recurring chills and high fever. All four statements are correct. Hence, option D is correct.",
+    "difficulty": "hard",
+    "concept": "Malaria - Life Cycle and Symptoms",
+    "year": null,
+    "est_time_seconds": 100
+  },
+  {
+    "id": "HHD-KCET-2026-Q28",
+    "question": "Which of the following statements correctly differentiates between humoral and cell-mediated immunity?\n\n(a) Humoral immunity is mediated by B-lymphocytes.\n(b) Cell-mediated immunity is mediated by T-lymphocytes.\n(c) Antibodies are the primary molecules involved in humoral immunity.\n(d) Cell-mediated immunity plays an important role in graft rejection.\n\nChoose the correct option.",
+    "imageUrl": null,
+    "options": [
+      "Only (a) and (b)",
+      "Only (a), (b) and (c)",
+      "Only (b), (c) and (d)",
+      "(a), (b), (c) and (d)"
+    ],
+    "correctOption": 3,
+    "explanation": "Humoral immunity is mediated by B-lymphocytes, which differentiate into plasma cells and produce antibodies. Cell-mediated immunity is carried out by T-lymphocytes. T-cells also play an important role in graft rejection because they can recognise transplanted tissues as foreign. Therefore, all four statements are correct. Hence, option D is correct.",
+    "difficulty": "hard",
+    "concept": "Acquired Immunity - Humoral and Cell-Mediated Immunity",
+    "year": null,
+    "est_time_seconds": 100
+  },
+  {
+    "id": "HHD-KCET-2026-Q29",
+    "question": "Which of the following statements about the treatment and diagnosis of cancer is INCORRECT?",
+    "imageUrl": null,
+    "options": [
+      "Radiotherapy uses radiation to destroy cancer cells.",
+      "Chemotherapy uses drugs to kill or inhibit the growth of cancer cells.",
+      "Immunotherapy involves stimulating the immune system to fight cancer.",
+      "Metastasis refers to the formation of antibodies against tumour cells."
+    ],
+    "correctOption": 3,
+    "explanation": "Metastasis is the process by which malignant tumour cells spread from their original site to distant parts of the body through blood or lymph. It does not refer to antibody formation. Radiotherapy, chemotherapy and immunotherapy are recognised approaches used in cancer treatment. Hence, option D is correct.",
+    "difficulty": "hard",
+    "concept": "Cancer - Diagnosis and Treatment",
+    "year": null,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "HHD-KCET-2026-Q30",
+    "question": "Consider the following statements regarding drugs and alcohol abuse:\n\n(a) Cocaine interferes with the transport of dopamine and produces intense euphoria.\n(b) Cannabinoids interact with cannabinoid receptors in the brain.\n(c) Heroin is chemically diacetylmorphine.\n(d) Excessive alcohol consumption can damage the liver and nervous system.\n\nWhich of the following combinations is correct?",
+    "imageUrl": null,
+    "options": [
+      "Only (a), (b) and (c)",
+      "Only (a), (c) and (d)",
+      "Only (b), (c) and (d)",
+      "(a), (b), (c) and (d)"
+    ],
+    "correctOption": 3,
+    "explanation": "Cocaine is a powerful CNS stimulant that interferes with dopamine transport, producing intense euphoria. Cannabinoids interact with cannabinoid receptors in the brain and affect cardiovascular and other body functions. Heroin is chemically diacetylmorphine, an opioid obtained by acetylation of morphine. Chronic excessive alcohol consumption can damage the liver and nervous system. Therefore, all four statements are correct. Hence, option D is correct.",
+    "difficulty": "hard",
+    "concept": "Drugs and Alcohol Abuse - Mechanism and Effects",
+    "year": null,
+    "est_time_seconds": 110
+  }
+]
