@@ -1,0 +1,546 @@
+[
+  {
+    "id": "SD-KCET-PHY-2026-Q1",
+    "question": "An n-type and p-type semiconductor can be obtained by respectively doping pure silicon with",
+    "imageUrl": null,
+    "options": [
+      "Arsenic and Phosphorous respectively",
+      "Indium and Aluminium respectively",
+      "Phosphorous and Indium respectively",
+      "Aluminium and Boron respectively"
+    ],
+    "correctOption": 2,
+    "explanation": "Step 1: An n-type semiconductor is made by doping with a pentavalent (Group 15) impurity such as Phosphorus or Arsenic, which donates extra free electrons.\n\nStep 2: A p-type semiconductor is made by doping with a trivalent (Group 13) impurity such as Boron, Aluminium or Indium, which creates holes.\n\nStep 3: So the pair must be (n-type, p-type) = (Phosphorus or Arsenic, Boron or Aluminium or Indium). Option A has two donors, and options B and D have two acceptors, so none of them is an (n-type, p-type) pair.\n\nHence option C (Phosphorous and Indium) is correct.",
+    "difficulty": "easy",
+    "concept": "Intrinsic & Extrinsic Semiconductors",
+    "year": 2026,
+    "est_time_seconds": 30
+  },
+  {
+    "id": "SD-KCET-PHY-2026-Q2",
+    "question": "In which of the following figures, diode is reverse biased?",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2026-Q2.png",
+    "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: A diode is forward biased when its p-side (anode) is at a higher potential than its n-side (cathode), $V_p > V_n$. It is reverse biased when $V_p < V_n$.\n\nStep 2: Option A: $V_p = 5\\,\\text{V} > V_n = 0\\,\\text{V}$, so forward biased.\n\nStep 3: Option B: $V_p = -20\\,\\text{V} < V_n = -10\\,\\text{V}$, so reverse biased.\n\nStep 4: Option C: $V_p = 15\\,\\text{V} > V_n = 10\\,\\text{V}$, so forward biased. Option D: $V_p = 20\\,\\text{V} > V_n = -5\\,\\text{V}$, so forward biased.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "p-n Junction Diode & Biasing",
+    "year": 2026,
+    "est_time_seconds": 40
+  },
+  {
+    "id": "SD-KCET-PHY-2026-Q3",
+    "question": "A wafer of pure germanium crystal has two parts X and Y. The end X is obtained by doping with arsenic and Y with indium. It is connected to a battery as shown in the figure. Which of the following statements is correct?",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2026-Q3.png",
+    "options": [
+      "X is p-type, Y is n-type and the junction is forward biased",
+      "X is n-type, Y is p-type and the junction is forward biased",
+      "X is p-type, Y is n-type and the junction is reverse biased",
+      "X is n-type, Y is p-type and the junction is reverse biased"
+    ],
+    "correctOption": 3,
+    "explanation": "Step 1: Arsenic is a Group 15 element (5 valence electrons), so doping germanium with it gives free electrons. Part X is n-type.\n\nStep 2: Indium is a Group 13 element (3 valence electrons), so it creates holes. Part Y is p-type.\n\nStep 3: In a battery symbol the longer line is the positive terminal and the shorter line is the negative terminal. In the figure, X is connected to the positive terminal and Y to the negative terminal.\n\nStep 4: The n-side connected to the positive terminal and the p-side connected to the negative terminal means the junction is reverse biased.\n\nHence option D is correct.",
+    "difficulty": "medium",
+    "concept": "p-n Junction Diode & Biasing",
+    "year": 2026,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "SD-KCET-PHY-2025-Q4",
+    "question": "Which of the following statements is correct for an n-type semiconductor?",
+    "imageUrl": null,
+    "options": [
+      "The donor energy level lies closely above the top of the valence band",
+      "The donor energy level lies at the half way mark of forbidden energy gap",
+      "The donor energy level does not exist",
+      "The donor energy level lies just below the bottom of the conduction band"
+    ],
+    "correctOption": 3,
+    "explanation": "Step 1: In an n-type semiconductor, the pentavalent impurity atoms add extra electrons at a donor energy level inside the forbidden gap.\n\nStep 2: This donor level lies very close to, and just below, the bottom of the conduction band, so electrons are easily excited into the conduction band even at room temperature.\n\nStep 3: A level just above the valence band is the acceptor level of a p-type semiconductor, so option A is wrong.\n\nHence option D is correct.",
+    "difficulty": "easy",
+    "concept": "Intrinsic & Extrinsic Semiconductors",
+    "year": 2025,
+    "est_time_seconds": 25
+  },
+  {
+    "id": "SD-KCET-PHY-2025-Q5",
+    "question": "The circuit shown in figure contains two ideal diodes $D_1$ and $D_2$. If a cell of emf $3\\,\\text{V}$ and negligible internal resistance is connected as shown, then the current through $70\\,\\Omega$ resistance, (in ampere) is",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2025-Q5.png",
+    "options": [
+      "0.01",
+      "0.02",
+      "0.03",
+      "0"
+    ],
+    "correctOption": 2,
+    "explanation": "Step 1: $D_1$ and $D_2$ are connected in opposite directions in two parallel branches (each in series with a $30\\,\\Omega$ resistor). For the cell polarity shown, one diode is forward biased and the other is reverse biased.\n\nStep 2: An ideal reverse biased diode acts as an open circuit, so no current flows in that branch. The ideal forward biased diode acts as a short circuit.\n\nStep 3: The current therefore flows through the cell, the $70\\,\\Omega$ resistor and one $30\\,\\Omega$ resistor only, so $R_{eq} = 30 + 70 = 100\\,\\Omega$.\n\nStep 4: $I = \\frac{V}{R_{eq}} = \\frac{3}{100} = 0.03\\,\\text{A}$.\n\nHence option C is correct.",
+    "difficulty": "medium",
+    "concept": "p-n Junction Diode & Biasing",
+    "year": 2025,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "SD-KCET-PHY-2024-Q6",
+    "question": "Depletion region in an unbiased semiconductor diode is a region consisting of",
+    "imageUrl": null,
+    "options": [
+      "both free electrons and holes",
+      "neither free electrons nor holes",
+      "only free electrons",
+      "only holes"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: At the p-n junction, electrons from the n-side and holes from the p-side diffuse across and recombine.\n\nStep 2: This leaves behind immobile positive donor ions on the n-side and immobile negative acceptor ions on the p-side.\n\nStep 3: So the depletion region has only immobile ions, and neither free electrons nor holes.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "p-n Junction Diode & Biasing",
+    "year": 2024,
+    "est_time_seconds": 25
+  },
+  {
+    "id": "SD-KCET-PHY-2024-Q7",
+    "question": "The upper level of valence band and lower level of conduction band overlap in the case of",
+    "imageUrl": null,
+    "options": [
+      "silicon",
+      "copper",
+      "carbon",
+      "germanium"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: In a conductor (metal) there is no forbidden energy gap, because the top of the valence band overlaps the bottom of the conduction band.\n\nStep 2: Copper is a conductor. Silicon and germanium are semiconductors with a small gap, and carbon (diamond) is an insulator with a large gap.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "Energy Bands & Classification of Solids",
+    "year": 2024,
+    "est_time_seconds": 25
+  },
+  {
+    "id": "SD-KCET-PHY-2024-Q8",
+    "question": "In the diagram shown, the Zener diode has a reverse breakdown voltage of $V_Z$. The current through the load resistance $R_L$ is $I_L$. The current through the Zener diode is",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2024-Q8.png",
+    "options": [
+      "$\\frac{V_0 - V_Z}{R_S}$",
+      "$\\frac{V_0 - V_Z}{R_L}$",
+      "$\\frac{V_Z}{R_L}$",
+      "$\\left(\\frac{V_0 - V_Z}{R_S}\\right) - I_L$"
+    ],
+    "correctOption": 3,
+    "explanation": "Step 1: In breakdown the Zener diode holds the voltage across the parallel combination of the Zener and $R_L$ at $V_Z$, so the voltage across the series resistor $R_S$ is $V_0 - V_Z$.\n\nStep 2: The total current through $R_S$ is $I = \\frac{V_0 - V_Z}{R_S}$.\n\nStep 3: This current splits at the junction into the Zener current and the load current, $I = I_Z + I_L$.\n\nStep 4: $I_Z = I - I_L = \\frac{V_0 - V_Z}{R_S} - I_L$.\n\nHence option D is correct.",
+    "difficulty": "easy",
+    "concept": "Special Diodes & Rectifiers",
+    "year": 2024,
+    "est_time_seconds": 45
+  },
+  {
+    "id": "SD-KCET-PHY-2024-Q9",
+    "question": "A $p-n$ junction diode is connected to a battery of emf $5.7\\,\\text{V}$ in series with a resistance $5\\,\\text{k}\\Omega$ such that it is forward biased. If the barrier potential of the diode is $0.7\\,\\text{V}$, neglecting the diode resistance, the current in the circuit is",
+    "imageUrl": null,
+    "options": [
+      "$1.14\\,\\text{mA}$",
+      "$1\\,\\text{mA}$",
+      "$1\\,\\text{A}$",
+      "$1.14\\,\\text{A}$"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: In forward bias, the diode drops its barrier potential $V_B = 0.7\\,\\text{V}$. The rest of the emf appears across the resistor.\n\nStep 2: Voltage across the resistor $= 5.7 - 0.7 = 5\\,\\text{V}$.\n\nStep 3: $I = \\frac{V - V_B}{R_S} = \\frac{5.7 - 0.7}{5 \\times 10^{3}} = 1 \\times 10^{-3}\\,\\text{A} = 1\\,\\text{mA}$.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "p-n Junction Diode & Biasing",
+    "year": 2024,
+    "est_time_seconds": 40
+  },
+  {
+    "id": "SD-KCET-PHY-2023-Q10",
+    "question": "When a p-n junction diode is in forward bias, which type of charge carriers flows in the connecting wire?",
+    "imageUrl": null,
+    "options": [
+      "Free electrons",
+      "Ions",
+      "Protons",
+      "Holes"
+    ],
+    "correctOption": 0,
+    "explanation": "Step 1: Inside the diode both electrons (in the n-region) and holes (in the p-region) carry current.\n\nStep 2: In the external connecting wires (metal), only free electrons can move. Holes exist only inside the semiconductor, and ions and protons do not move through a metal wire.\n\nHence option A is correct.",
+    "difficulty": "easy",
+    "concept": "p-n Junction Diode & Biasing",
+    "year": 2023,
+    "est_time_seconds": 25
+  },
+  {
+    "id": "SD-KCET-PHY-2023-Q11",
+    "question": "A full-wave rectifier with diodes $D_1$ and $D_2$ is used to rectify $50\\,\\text{Hz}$ alternating voltage. The diode $D_1$ conducts ......... times in one second.",
+    "imageUrl": null,
+    "options": [
+      "100",
+      "25",
+      "75",
+      "50"
+    ],
+    "correctOption": 3,
+    "explanation": "Step 1: In a full-wave rectifier, one diode conducts during the positive half cycle and the other conducts during the negative half cycle.\n\nStep 2: So each diode conducts once in every complete cycle of the input.\n\nStep 3: A $50\\,\\text{Hz}$ supply has 50 complete cycles per second, so $D_1$ conducts 50 times in one second. (The rectified output has 100 pulses per second, but that is the two diodes together.)\n\nHence option D is correct.",
+    "difficulty": "easy",
+    "concept": "Special Diodes & Rectifiers",
+    "year": 2023,
+    "est_time_seconds": 35
+  },
+  {
+    "id": "SD-KCET-PHY-2023-Q12",
+    "question": "A truth table for the given circuit is (outputs $Y$ are listed for $(A, B) = (1,1), (1,0), (0,1), (0,0)$ in that order)",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2023-Q12.png",
+    "options": [
+      "$Y = 1, 1, 0, 1$",
+      "$Y = 1, 0, 1, 1$",
+      "$Y = 1, 1, 1, 1$",
+      "$Y = 1, 1, 1, 0$"
+    ],
+    "correctOption": 2,
+    "explanation": "Step 1: Reading the circuit, the top gate is a NOR gate with inputs $A, B$, the bottom gate is an AND gate with inputs $A, B$, and the last gate is a NAND gate fed by these two outputs.\n\nStep 2: $Y = \\overline{\\overline{(A + B)} \\cdot (AB)}$. By De Morgan's law, $Y = (A + B) + \\overline{AB} = A + B + \\bar{A} + \\bar{B}$.\n\nStep 3: Group the terms: $Y = (A + \\bar{A}) + (B + \\bar{B}) = 1 + 1 = 1$.\n\nStep 4: So the output is 1 for every combination of $A$ and $B$.\n\nHence option C is correct.",
+    "difficulty": "medium",
+    "concept": "Logic Gates & Boolean Algebra",
+    "year": 2023,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "SD-KCET-PHY-2022-Q13",
+    "question": "The resistivity of a semiconductor at room temperature is in between",
+    "imageUrl": null,
+    "options": [
+      "$10^{-3}$ to $10^{6}\\,\\Omega\\text{-cm}$",
+      "$10^{6}$ to $10^{8}\\,\\Omega\\text{-cm}$",
+      "$10^{10}$ to $10^{12}\\,\\Omega\\text{-cm}$",
+      "$10^{-2}$ to $10^{-5}\\,\\Omega\\text{-cm}$"
+    ],
+    "correctOption": 0,
+    "explanation": "Step 1: Semiconductors lie between good conductors (very low resistivity) and insulators (very high resistivity).\n\nStep 2: The range $10^{-2}$ to $10^{-5}\\,\\Omega\\text{-cm}$ is the very low resistivity of conductors, and $10^{10}$ to $10^{12}\\,\\Omega\\text{-cm}$ is the very high resistivity of insulators. The range $10^{6}$ to $10^{8}\\,\\Omega\\text{-cm}$ is already too high for a semiconductor.\n\nStep 3: The wide intermediate range $10^{-3}$ to $10^{6}\\,\\Omega\\text{-cm}$ is the one that fits semiconductors, and it varies with the material, doping and temperature.\n\nHence option A is correct.",
+    "difficulty": "easy",
+    "concept": "Energy Bands & Classification of Solids",
+    "year": 2022,
+    "est_time_seconds": 30
+  },
+  {
+    "id": "SD-KCET-PHY-2022-Q14",
+    "question": "The forbidden energy gap for Ge crystal at $0\\,\\text{K}$ is",
+    "imageUrl": null,
+    "options": [
+      "$0.71\\,\\text{eV}$",
+      "$2.57\\,\\text{eV}$",
+      "$6.57\\,\\text{eV}$",
+      "$0.071\\,\\text{eV}$"
+    ],
+    "correctOption": 0,
+    "explanation": "Step 1: Germanium is a semiconductor. Its forbidden energy gap is about $0.7\\,\\text{eV}$ (about $0.74\\,\\text{eV}$ at $0\\,\\text{K}$ and $0.67\\,\\text{eV}$ at room temperature).\n\nStep 2: Gaps of $2.57\\,\\text{eV}$ and $6.57\\,\\text{eV}$ are far too large for germanium and are typical of insulators. A gap of $0.071\\,\\text{eV}$ is ten times too small.\n\nStep 3: So the value close to the actual gap of germanium is $0.71\\,\\text{eV}$.\n\nHence option A is correct.",
+    "difficulty": "easy",
+    "concept": "Energy Bands & Classification of Solids",
+    "year": 2022,
+    "est_time_seconds": 25
+  },
+  {
+    "id": "SD-KCET-PHY-2022-Q15",
+    "question": "Which logic gate is represented by the following combination of logic gates?",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2022-Q15.png",
+    "options": [
+      "NAND",
+      "AND",
+      "NOR",
+      "OR"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: In the figure, inputs $A$ and $B$ each go through a NOT gate, giving $\\bar{A}$ and $\\bar{B}$. These two go into a NOR gate.\n\nStep 2: $Y = \\overline{\\bar{A} + \\bar{B}}$.\n\nStep 3: By De Morgan's law, $Y = \\bar{\\bar{A}} \\cdot \\bar{\\bar{B}} = A \\cdot B$.\n\nStep 4: $Y = A \\cdot B$ is the output of an AND gate.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "Logic Gates & Boolean Algebra",
+    "year": 2022,
+    "est_time_seconds": 50
+  },
+  {
+    "id": "SD-KCET-PHY-2021-Q16",
+    "question": "The circuit given represents which of the logic operations?",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2021-Q16.png",
+    "options": [
+      "OR",
+      "AND",
+      "NOT",
+      "NOR"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: The first gate is a NAND gate with inputs $A$ and $B$, so its output is $\\overline{AB}$.\n\nStep 2: The second gate is a NAND gate with both inputs joined together, so it acts as a NOT gate.\n\nStep 3: $Y = \\overline{\\overline{AB}} = AB$.\n\nStep 4: $Y = AB$ is the output of an AND gate.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "Logic Gates & Boolean Algebra",
+    "year": 2021,
+    "est_time_seconds": 45
+  },
+  {
+    "id": "SD-KCET-PHY-2021-Q17",
+    "question": "Identify the incorrect statement.",
+    "imageUrl": null,
+    "options": [
+      "When a p-n junction diode is forward biased, then the width of the depletion region decreases.",
+      "When a p-n junction diode is reverse biased, the barrier potential increases.",
+      "A photodiode is operated in the reverse bias.",
+      "An LED is a lightly doped p-n junction diode which emits spontaneous radiation on forward biasing."
+    ],
+    "correctOption": 3,
+    "explanation": "Step 1: Option A is true. Forward bias narrows the depletion region.\n\nStep 2: Option B is true. Reverse bias adds to the barrier potential and widens the depletion region.\n\nStep 3: Option C is true. A photodiode works in reverse bias so that the small photocurrent is easy to measure.\n\nStep 4: Option D is false. An LED is a heavily doped p-n junction that emits light spontaneously when forward biased, not a lightly doped one.\n\nHence the incorrect statement is option D.",
+    "difficulty": "medium",
+    "concept": "Special Diodes & Rectifiers",
+    "year": 2021,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "SD-KCET-PHY-2021-Q18",
+    "question": "Three photodiodes $D_1$, $D_2$ and $D_3$ are made of semiconductors having band gaps of $2.5\\,\\text{eV}$, $2\\,\\text{eV}$ and $3\\,\\text{eV}$, respectively. Which one will be able to detect light of wavelength $600\\,\\text{nm}$?",
+    "imageUrl": null,
+    "options": [
+      "$D_1$ only",
+      "Both $D_1$ and $D_3$",
+      "$D_2$ only",
+      "All of these"
+    ],
+    "correctOption": 2,
+    "explanation": "Step 1: A photodiode detects light only if the photon energy is at least equal to its band gap, $E \\geq E_g$.\n\nStep 2: Photon energy $E = \\frac{hc}{\\lambda} = \\frac{1242}{600}\\,\\text{eV} \\approx 2.07\\,\\text{eV}$ (using $hc = 1242\\,\\text{eV nm}$).\n\nStep 3: $D_1$ has $E_g = 2.5\\,\\text{eV}$ and $D_3$ has $E_g = 3\\,\\text{eV}$. Both are greater than $2.07\\,\\text{eV}$, so they cannot detect this light.\n\nStep 4: $D_2$ has $E_g = 2\\,\\text{eV} < 2.07\\,\\text{eV}$, so only $D_2$ detects it.\n\nHence option C is correct.",
+    "difficulty": "medium",
+    "concept": "Special Diodes & Rectifiers",
+    "year": 2021,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "SD-KCET-PHY-2020-Q19",
+    "question": "In the following circuit what are P and Q",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2020-Q19.png",
+    "options": [
+      "$P = 1, Q = 0$",
+      "$P = 0, Q = 1$",
+      "$P = 0, Q = 0$",
+      "$P = 1, Q = 1$"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: The circuit is two cross-coupled NAND gates, with input $A = 1$ on the top gate and $B = 0$ on the bottom gate. So $P = \\overline{A \\cdot Q}$ and $Q = \\overline{B \\cdot P}$.\n\nStep 2: Since $B = 0$, $B \\cdot P = 0$ whatever $P$ is, so $Q = \\overline{0} = 1$.\n\nStep 3: With $Q = 1$ and $A = 1$, $P = \\overline{1 \\cdot 1} = 0$.\n\nStep 4: Check: $Q = \\overline{0 \\cdot 0} = 1$, which is consistent.\n\nHence $P = 0, Q = 1$, which is option B.",
+    "difficulty": "medium",
+    "concept": "Logic Gates & Boolean Algebra",
+    "year": 2020,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "SD-KCET-PHY-2020-Q20",
+    "question": "A positive hole in a semiconductor is",
+    "imageUrl": null,
+    "options": [
+      "an anti-particle of electron",
+      "a vacancy created when an electron leaves a covalent bond",
+      "absence of free electrons",
+      "an artificially created particle"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: When a valence electron gains enough energy (at least the energy gap $E_g$), it breaks its covalent bond and moves to the conduction band.\n\nStep 2: It leaves behind a vacancy in the covalent bond, and this vacancy behaves as a positive charge carrier called a hole.\n\nStep 3: A hole is not an anti-particle (an electron meeting a hole is recombination, not annihilation) and it is not artificially created.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "Intrinsic & Extrinsic Semiconductors",
+    "year": 2020,
+    "est_time_seconds": 25
+  },
+  {
+    "id": "SD-KCET-PHY-2019-Q21",
+    "question": "The conductivity of semiconductor increases with increase in temperature because",
+    "imageUrl": null,
+    "options": [
+      "number density of charge carriers increases",
+      "relaxation time increases",
+      "both number density of charge carriers and relaxation time increases",
+      "number density of current carriers increases, relaxation time decreases but effect of decrease in relaxation time is much less than increase in number density"
+    ],
+    "correctOption": 3,
+    "explanation": "Step 1: With a rise in temperature, more covalent bonds break, so the number density of charge carriers (electrons and holes) increases a lot.\n\nStep 2: At the same time, more frequent collisions reduce the relaxation time $\\tau$.\n\nStep 3: Conductivity $\\sigma = \\frac{n e^{2} \\tau}{m}$. The fall in $\\tau$ is much smaller than the rise in $n$, so $\\sigma$ increases overall.\n\nHence option D is correct.",
+    "difficulty": "easy",
+    "concept": "Intrinsic & Extrinsic Semiconductors",
+    "year": 2019,
+    "est_time_seconds": 40
+  },
+  {
+    "id": "SD-KCET-PHY-2019-Q22",
+    "question": "For a transistor amplifier, the voltage gain",
+    "imageUrl": null,
+    "options": [
+      "remains constant for all frequencies",
+      "is high at high and low frequencies and constant in the middle frequency range",
+      "is low at high and low frequencies and constant at mid frequencies",
+      "constant at high frequencies and low at low frequencies"
+    ],
+    "correctOption": 2,
+    "explanation": "Step 1: The frequency response of a transistor amplifier is a bell-shaped curve with a flat middle region.\n\nStep 2: At low frequencies the gain falls because of the coupling and bypass capacitors. At high frequencies it falls because of the transistor's internal and stray capacitances.\n\nStep 3: In the mid-frequency range the gain is constant (maximum).\n\nHence option C is correct.",
+    "difficulty": "easy",
+    "concept": "Transistors & Amplifiers",
+    "year": 2019,
+    "est_time_seconds": 30
+  },
+  {
+    "id": "SD-KCET-PHY-2019-Q23",
+    "question": "In the following circuit, what are P and Q?",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2019-Q23.png",
+    "options": [
+      "$P = 0, Q = 0$",
+      "$P = 1, Q = 0$",
+      "$P = 0, Q = 1$",
+      "$P = 1, Q = 1$"
+    ],
+    "correctOption": 2,
+    "explanation": "Step 1: The circuit is two cross-coupled NOR gates, with input $1$ on the top gate and input $0$ on the bottom gate. So $P = \\overline{1 + Q}$ and $Q = \\overline{0 + P}$.\n\nStep 2: A NOR gate with any input equal to 1 gives 0, so $P = 0$.\n\nStep 3: With $P = 0$, $Q = \\overline{0 + 0} = 1$.\n\nStep 4: Check: $P = \\overline{1 + 1} = 0$, which is consistent.\n\nHence $P = 0, Q = 1$, which is option C.",
+    "difficulty": "medium",
+    "concept": "Logic Gates & Boolean Algebra",
+    "year": 2019,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "SD-KCET-PHY-2018-Q24",
+    "question": "In a CE amplifier, the input AC signal to be amplified is applied across",
+    "imageUrl": null,
+    "options": [
+      "forward biased emitter-base junction",
+      "reverse biased collector-base junction",
+      "reverse biased emitter-base junction",
+      "forward biased collector-base junction"
+    ],
+    "correctOption": 0,
+    "explanation": "Step 1: In a common emitter amplifier the emitter-base junction is forward biased (low input resistance) and the collector-base junction is reverse biased.\n\nStep 2: The input AC signal is applied between the base and the emitter, so it is applied across the forward biased emitter-base junction.\n\nHence option A is correct.",
+    "difficulty": "easy",
+    "concept": "Transistors & Amplifiers",
+    "year": 2018,
+    "est_time_seconds": 30
+  },
+  {
+    "id": "SD-KCET-PHY-2018-Q25",
+    "question": "If $A = 1$ and $B = 0$, then in terms of Boolean algebra, $A + \\bar{B} =$",
+    "imageUrl": null,
+    "options": [
+      "$B$",
+      "$\\bar{B}$",
+      "$A$",
+      "$\\bar{A}$"
+    ],
+    "correctOption": 2,
+    "explanation": "Step 1: Since $B = 0$, $\\bar{B} = 1$.\n\nStep 2: $A + \\bar{B} = 1 + 1 = 1$, because in Boolean algebra $1 + 1 = 1$.\n\nStep 3: Since $A = 1$, the result $1$ equals $A$, which is the intended answer (note that $\\bar{B}$ is also $1$ for these inputs, but the answer key gives option C).\n\nHence option C is correct.",
+    "difficulty": "easy",
+    "concept": "Logic Gates & Boolean Algebra",
+    "year": 2018,
+    "est_time_seconds": 30
+  },
+  {
+    "id": "SD-KCET-PHY-2018-Q26",
+    "question": "The density of electron-hole pair in a pure germanium is $3 \\times 10^{16}\\,\\text{m}^{-3}$ at room temperature. On doping with aluminium, the hole density increases to $4.5 \\times 10^{22}\\,\\text{m}^{-3}$. Now, the electron density (in $\\text{m}^{-3}$) in doped germanium will be",
+    "imageUrl": null,
+    "options": [
+      "$1 \\times 10^{10}$",
+      "$2 \\times 10^{10}$",
+      "$0.5 \\times 10^{10}$",
+      "$4 \\times 10^{10}$"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: For pure germanium, $n_i = p_i = 3 \\times 10^{16}\\,\\text{m}^{-3}$. Aluminium is an acceptor impurity, so the doped crystal is p-type with hole density $p = 4.5 \\times 10^{22}\\,\\text{m}^{-3}$.\n\nStep 2: The law of mass action gives $n \\cdot p = n_i^{2}$.\n\nStep 3: $n_i^{2} = (3 \\times 10^{16})^{2} = 9 \\times 10^{32}\\,\\text{m}^{-6}$.\n\nStep 4: $n = \\frac{n_i^{2}}{p} = \\frac{9 \\times 10^{32}}{4.5 \\times 10^{22}} = 2 \\times 10^{10}\\,\\text{m}^{-3}$.\n\nHence option B is correct.",
+    "difficulty": "medium",
+    "concept": "Intrinsic & Extrinsic Semiconductors",
+    "year": 2018,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "SD-KCET-PHY-2018-Q27",
+    "question": "The DC common emitter current gain of an $n-p-n$ transistor is $50$. The potential difference applied across the collector and emitter of a transistor used in CE configuration is, $V_{CE} = 2\\,\\text{V}$. If the collector resistance $R_C = 4\\,\\text{k}\\Omega$, the base current ($I_B$) and the collector current ($I_C$) are",
+    "imageUrl": null,
+    "options": [
+      "$I_B = 10\\,\\mu\\text{A}, I_C = 0.5\\,\\text{mA}$",
+      "$I_B = 0.5\\,\\mu\\text{A}, I_C = 10\\,\\text{mA}$",
+      "$I_B = 5\\,\\mu\\text{A}, I_C = 1\\,\\text{mA}$",
+      "$I_B = 1\\,\\mu\\text{A}, I_C = 0.5\\,\\text{mA}$"
+    ],
+    "correctOption": 0,
+    "explanation": "Step 1: As intended in this question, the $2\\,\\text{V}$ is taken to drive the collector current through $R_C$ (the question does not give the supply voltage, so this is the only reading that fixes the currents).\n\nStep 2: $I_C = \\frac{V_{CE}}{R_C} = \\frac{2\\,\\text{V}}{4\\,\\text{k}\\Omega} = 0.5\\,\\text{mA}$.\n\nStep 3: The current gain is $\\beta = \\frac{I_C}{I_B} = 50$, so $I_B = \\frac{I_C}{\\beta} = \\frac{0.5\\,\\text{mA}}{50} = 0.01\\,\\text{mA} = 10\\,\\mu\\text{A}$.\n\nStep 4: Check with the other options: with $I_C = 0.5\\,\\text{mA}$ only option A gives $\\beta = 50$ (option D would give $\\beta = 500$).\n\nHence option A is correct.",
+    "difficulty": "medium",
+    "concept": "Transistors & Amplifiers",
+    "year": 2018,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "SD-KCET-PHY-2017-Q28",
+    "question": "In the three parts of a transistor, 'Emitter' is of",
+    "imageUrl": null,
+    "options": [
+      "larger size and lightly doped",
+      "moderate size and heavily doped",
+      "thin size and heavily doped",
+      "large size and moderately doped"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: The emitter supplies the majority carriers, so it is heavily doped, and it is of moderate size.\n\nStep 2: The base is thin and lightly doped. The collector is the largest part and is moderately doped.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "Transistors & Amplifiers",
+    "year": 2017,
+    "est_time_seconds": 25
+  },
+  {
+    "id": "SD-KCET-PHY-2017-Q29",
+    "question": "The energy gap in case of which of the following is less than $3\\,\\text{eV}$?",
+    "imageUrl": null,
+    "options": [
+      "Germanium",
+      "Iron",
+      "Copper",
+      "Aluminium"
+    ],
+    "correctOption": 0,
+    "explanation": "Step 1: Iron, copper and aluminium are metals. Their valence and conduction bands overlap, so they have no energy gap (effectively $0\\,\\text{eV}$).\n\nStep 2: Germanium is a semiconductor with a finite gap of about $0.7\\,\\text{eV}$, which is less than $3\\,\\text{eV}$.\n\nStep 3: Of the given options, only germanium has a real, non-zero gap that is less than $3\\,\\text{eV}$.\n\nHence option A is correct.",
+    "difficulty": "easy",
+    "concept": "Energy Bands & Classification of Solids",
+    "year": 2017,
+    "est_time_seconds": 25
+  },
+  {
+    "id": "SD-KCET-PHY-2017-Q30",
+    "question": "In the figure shown, if the diode forward voltage drop is $0.2\\,\\text{V}$, the voltage difference between $A$ and $B$ is",
+    "imageUrl": "/images/semiconductor-devices/KCET-PHY-2017-Q30.png",
+    "options": [
+      "$2.2\\,\\text{V}$",
+      "$1.3\\,\\text{V}$",
+      "$0$",
+      "$0.5\\,\\text{V}$"
+    ],
+    "correctOption": 0,
+    "explanation": "Step 1: The figure shows a current of $0.2\\,\\text{mA}$ flowing from $A$ to $B$ through a $5\\,\\text{k}\\Omega$ resistor, a diode and another $5\\,\\text{k}\\Omega$ resistor in series (the capacitor branch carries no DC current).\n\nStep 2: Voltage drop across each $5\\,\\text{k}\\Omega$ resistor $= 0.2 \\times 10^{-3} \\times 5 \\times 10^{3} = 1.0\\,\\text{V}$.\n\nStep 3: By Kirchhoff's voltage law, $V_{AB} = 1.0 + 0.2 + 1.0 = 2.2\\,\\text{V}$ (the middle $0.2\\,\\text{V}$ is the diode's forward drop).\n\nHence option A is correct.",
+    "difficulty": "medium",
+    "concept": "p-n Junction Diode & Biasing",
+    "year": 2017,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "SD-KCET-PHY-2017-Q31",
+    "question": "Which of the following semi-conducting device is used as voltage regulator?",
+    "imageUrl": null,
+    "options": [
+      "LASER diode",
+      "Zener diode",
+      "Solar cell",
+      "Photo diode"
+    ],
+    "correctOption": 1,
+    "explanation": "Step 1: A voltage regulator keeps the output voltage constant despite changes in load current or supply voltage.\n\nStep 2: A Zener diode in reverse breakdown holds an almost constant voltage across it even when the current through it varies a lot, so it is used as a voltage regulator.\n\nStep 3: A laser diode emits coherent light, a solar cell converts light to electrical energy, and a photodiode detects light. None of these regulates voltage.\n\nHence option B is correct.",
+    "difficulty": "easy",
+    "concept": "Special Diodes & Rectifiers",
+    "year": 2017,
+    "est_time_seconds": 20
+  },
+  {
+    "id": "SD-KCET-PHY-2017-Q32",
+    "question": "Which of the following logic gate is universal gate",
+    "imageUrl": null,
+    "options": [
+      "OR gate",
+      "NOT gate",
+      "AND gate",
+      "NAND gate"
+    ],
+    "correctOption": 3,
+    "explanation": "Step 1: A universal gate is one from which every other gate (AND, OR, NOT) can be built.\n\nStep 2: NAND (and NOR) gates are universal gates. The OR, NOT and AND gates are not universal, because none of them can produce all the other gates by itself.\n\nHence option D (NAND) is correct.",
+    "difficulty": "easy",
+    "concept": "Logic Gates & Boolean Algebra",
+    "year": 2017,
+    "est_time_seconds": 20
+  }
+]

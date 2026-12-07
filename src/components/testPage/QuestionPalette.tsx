@@ -99,7 +99,7 @@ export function QuestionPalette({
 
   if (layout === 'horizontal') {
     return (
-      <div className="flex overflow-x-auto gap-2 p-2 snap-x [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+      <div className="flex overflow-x-auto gap-2 p-2 snap-x [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-none]">
         {questions.map((q, i) => renderButton(q, i))}
       </div>
     );

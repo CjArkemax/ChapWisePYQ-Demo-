@@ -54,6 +54,18 @@ export const CHAPTERS: Chapter[] = [
     title: 'Human Health and Disease',
     jsonPath: '/human-health-and-disease.json',
     timeLimitMinutes: 20,
+  },
+  {
+    id: 'semiconductors-devices-and-circuits',
+    title: 'Semiconductors, Devices and Circuits',
+    jsonPath: '/semiconductor-devices.json',
+    timeLimitMinutes: 37,
+  },
+  {
+    id: 'principles-of-inheritance-and-variation',
+    title: 'Principles of Inheritance and Variation',
+    jsonPath: '/principles-of-inheritance-and-variation.json',
+    timeLimitMinutes: 30,
   }
 ];
 

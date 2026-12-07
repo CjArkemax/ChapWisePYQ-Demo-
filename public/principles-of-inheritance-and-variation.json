@@ -1,0 +1,512 @@
+[
+  {
+    "id": "PIV-KCET-BIO-2026-Q1",
+    "question": "In a plant with genotype $TtRr$, the two gene pairs assort independently. Which statement correctly describes the probability of obtaining an offspring with genotype $Tt rr$ from the self-cross $TtRr \\times TtRr$?",
+    "imageUrl": null,
+    "options": [
+      "$1/4$",
+      "$1/8$",
+      "$1/16$",
+      "$3/16$"
+    ],
+    "correctOption": 1,
+    "explanation": "For the T locus, $Tt \\times Tt$ gives $P(Tt)=1/2$. For the R locus, $Rr \\times Rr$ gives $P(rr)=1/4$. Independent assortment allows multiplication: $P(Tt rr)=1/2\\times1/4=1/8$. The answer is option B.",
+    "difficulty": "hard",
+    "concept": "Independent assortment; probability in a dihybrid cross",
+    "year": 2026,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q2",
+    "question": "A heterozygous tall pea plant is crossed with a dwarf plant. Among 160 progeny, 82 are tall and 78 are dwarf. Which inference is most appropriate?",
+    "imageUrl": null,
+    "options": [
+      "The tall allele is incompletely dominant",
+      "The observed result is consistent with a 1:1 test-cross ratio",
+      "The dwarf parent must be heterozygous",
+      "The genes show a 3:1 segregation ratio"
+    ],
+    "correctOption": 1,
+    "explanation": "A test cross is a cross between an individual showing the dominant phenotype and a homozygous recessive individual. $Tt\\times tt$ predicts 1/2 tall and 1/2 dwarf. For 160 offspring, the expectation is 80:80; 82:78 is a plausible sampling deviation. Option B is correct.",
+    "difficulty": "hard",
+    "concept": "Test cross and monohybrid inheritance",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q3",
+    "question": "In snapdragon, red-flowered plants (RR) crossed with white-flowered plants (rr) produce pink F1 plants. If two F1 plants are crossed, what fraction of F2 plants will be pink?",
+    "imageUrl": null,
+    "options": [
+      "$1/4$",
+      "$1/2$",
+      "$3/4$",
+      "All"
+    ],
+    "correctOption": 1,
+    "explanation": "The F1 genotype is Rr and shows an intermediate pink phenotype. The cross Rr × Rr gives genotypes 1 RR : 2 Rr : 1 rr. Since only Rr is pink, the pink fraction is 2/4 = 1/2. The phenotypic ratio is 1 red : 2 pink : 1 white.",
+    "difficulty": "hard",
+    "concept": "Incomplete dominance",
+    "year": 2026,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q4",
+    "question": "A person with blood group AB has children with a person whose blood group is O. Which set of blood groups is possible among their children, assuming ordinary ABO inheritance?",
+    "imageUrl": null,
+    "options": [
+      "A or B only",
+      "AB or O only",
+      "A, B, AB and O",
+      "A or O only"
+    ],
+    "correctOption": 0,
+    "explanation": "The AB parent has genotype $I^A I^B$ and the O parent has genotype $ii$. The AB parent produces $I^A$ or $I^B$ gametes, while the O parent produces only $i$. Offspring are $I^A i$ (group A) or $I^B i$ (group B), each with probability 1/2. AB and O are not possible in this cross.",
+    "difficulty": "hard",
+    "concept": "Multiple alleles and codominance; ABO blood groups",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q5",
+    "question": "A plant with genotype $AaBb$ is test-crossed with $aabb$. The offspring occur in the following proportions: AB = 41%, ab = 39%, Ab = 10%, aB = 10%. What is the most reasonable conclusion?",
+    "imageUrl": null,
+    "options": [
+      "The genes assort independently",
+      "The genes are linked, with approximately 20% recombination",
+      "The genes are completely linked with no crossing over",
+      "The dominant alleles are lethal in combination"
+    ],
+    "correctOption": 1,
+    "explanation": "In a test cross, offspring classes directly reflect gametes produced by the heterozygote. The parental combinations AB and ab total 80%; recombinant combinations Ab and aB total 20%. A recombination frequency of about 20% indicates linkage, with an estimated map distance of about 20 cM under the usual mapping approximation. Option B is correct.",
+    "difficulty": "hard",
+    "concept": "Linkage and recombination frequency",
+    "year": 2026,
+    "est_time_seconds": 100
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q6",
+    "question": "Which statement best explains why a test cross is useful for determining whether two genes are linked?",
+    "imageUrl": null,
+    "options": [
+      "It prevents crossing over during meiosis",
+      "It makes the phenotype of each offspring reveal the gamete contributed by the heterozygote",
+      "It converts recessive alleles into dominant alleles",
+      "It ensures that all offspring are genetically identical"
+    ],
+    "correctOption": 1,
+    "explanation": "The homozygous recessive tester contributes only recessive alleles. Therefore, the phenotype/genotype class of each offspring identifies which allele combination came from the heterozygous parent. Comparing parental and recombinant classes allows linkage and recombination frequency to be assessed.",
+    "difficulty": "hard",
+    "concept": "Test cross as a tool in linkage analysis",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q7",
+    "question": "In a dihybrid cross, the F2 phenotypic ratio is close to 9:3:3:1. Which pair of conditions is required for this classical ratio?",
+    "imageUrl": null,
+    "options": [
+      "Complete dominance at both loci and independent assortment",
+      "Incomplete dominance at both loci and linkage",
+      "Codominance at one locus and lethal alleles at the other",
+      "Complete linkage and absence of segregation"
+    ],
+    "correctOption": 0,
+    "explanation": "The classical 9:3:3:1 ratio arises when each gene pair shows complete dominance and the alleles of the two gene pairs assort independently, with normal segregation and equal viability of genotypes. Linkage or non-complete dominance changes the expected phenotypic classes or ratio.",
+    "difficulty": "hard",
+    "concept": "Dihybrid inheritance; Mendel's law of independent assortment",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q8",
+    "question": "A couple has a child affected by an autosomal recessive disorder, although neither parent is affected. What is the probability that their next child will be affected, assuming both parents are carriers?",
+    "imageUrl": null,
+    "options": [
+      "$0$",
+      "$1/4$",
+      "$1/2$",
+      "$3/4$"
+    ],
+    "correctOption": 1,
+    "explanation": "Unaffected carrier parents have genotypes Aa × Aa. Each pregnancy is an independent event. The possible genotypes are 1 AA : 2 Aa : 1 aa, so the probability of an affected aa child is 1/4 for every pregnancy, regardless of the previous child's genotype or sex.",
+    "difficulty": "hard",
+    "concept": "Autosomal recessive inheritance; probability",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q9",
+    "question": "A rare trait appears in every generation, affects males and females, and an affected father has an affected son. Which inheritance pattern is most strongly supported by these observations?",
+    "imageUrl": null,
+    "options": [
+      "X-linked recessive",
+      "Autosomal dominant",
+      "Y-linked only",
+      "Mitochondrial"
+    ],
+    "correctOption": 1,
+    "explanation": "Vertical transmission across successive generations supports dominant inheritance. Father-to-son transmission rules out X-linked transmission because a father gives his Y chromosome, not his X chromosome, to a son. Involvement of both sexes is consistent with an autosomal trait. These observations most strongly support autosomal dominant inheritance.",
+    "difficulty": "hard",
+    "concept": "Pedigree analysis; autosomal dominant inheritance",
+    "year": 2026,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q10",
+    "question": "A colour-blind man marries a woman with normal vision whose father was colour-blind. Assuming the usual X-linked recessive inheritance and no new mutation, what is the probability that a child of this couple will be a colour-blind son?",
+    "imageUrl": null,
+    "options": [
+      "$1/4$",
+      "$1/2$",
+      "$3/4$",
+      "$1/8$"
+    ],
+    "correctOption": 0,
+    "explanation": "The woman must be a carrier: $X^C X^c$, because her father was colour-blind and passed $X^c$ to all daughters; her normal phenotype means she also has $X^C$. The man is $X^cY$. A child is a son with probability 1/2, and a son receives his X chromosome from the mother, with probability 1/2 of receiving $X^c$. Joint probability = 1/2 × 1/2 = 1/4.",
+    "difficulty": "hard",
+    "concept": "X-linked recessive inheritance; sex-linked probability",
+    "year": 2026,
+    "est_time_seconds": 100
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q11",
+    "question": "In humans, a carrier woman for haemophilia marries a normal man. Which statement is correct?",
+    "imageUrl": null,
+    "options": [
+      "All sons will be haemophilic",
+      "Half of the sons are expected to be haemophilic",
+      "All daughters will be haemophilic",
+      "Half of the daughters are expected to be haemophilic"
+    ],
+    "correctOption": 1,
+    "explanation": "Let the normal allele be $X^H$ and the haemophilia allele be $X^h$. The cross is $X^H X^h \\times X^H Y$. Sons receive Y from the father and one X from the mother; half are expected to receive $X^h$ and be affected. Daughters receive the father's normal $X^H$, so none are expected to be affected in this cross, although half are carriers.",
+    "difficulty": "hard",
+    "concept": "Haemophilia; X-linked recessive inheritance",
+    "year": 2026,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q12",
+    "question": "The diagram represents exchange between non-sister chromatids of homologous chromosomes. At which meiotic stage does this exchange normally occur?",
+    "imageUrl": "images/principles-of-inheritance-and-variation/PIV-KCET-BIO-2026-Q12.png",
+    "options": [
+      "Leptotene of prophase I",
+      "Pachytene of prophase I",
+      "Diplotene of prophase I",
+      "Anaphase II"
+    ],
+    "correctOption": 1,
+    "explanation": "Synapsis of homologous chromosomes occurs during zygotene. Crossing over, the exchange of segments between non-sister chromatids of homologous chromosomes, occurs during pachytene of prophase I. Chiasmata become clearly visible as homologues begin to separate during diplotene.",
+    "difficulty": "hard",
+    "concept": "Meiosis; crossing over and recombination",
+    "year": 2026,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q13",
+    "question": "Which event is correctly matched with its meiotic stage?",
+    "imageUrl": null,
+    "options": [
+      "Synapsis — diplotene",
+      "Terminalisation of chiasmata — zygotene",
+      "Crossing over — pachytene",
+      "Separation of homologous chromosomes — metaphase I"
+    ],
+    "correctOption": 2,
+    "explanation": "Crossing over occurs during pachytene. Synapsis occurs during zygotene, chiasmata become visible during diplotene and their terminalisation progresses towards diakinesis. Homologous chromosomes separate during anaphase I, not metaphase I.",
+    "difficulty": "hard",
+    "concept": "Meiotic prophase I stages",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q14",
+    "question": "A diploid organism has 2n = 14 chromosomes. After completion of meiosis I, each daughter cell normally contains",
+    "imageUrl": null,
+    "options": [
+      "14 chromosomes, each with one chromatid",
+      "7 chromosomes, each with two chromatids",
+      "7 chromosomes, each with one chromatid",
+      "28 chromosomes, each with two chromatids"
+    ],
+    "correctOption": 1,
+    "explanation": "Meiosis I is the reductional division: homologous chromosomes separate, reducing the chromosome number from 14 to 7. Each chromosome still consists of two sister chromatids because centromeres do not divide in meiosis I. Thus each daughter cell has 7 duplicated chromosomes.",
+    "difficulty": "hard",
+    "concept": "Chromosome behaviour during meiosis",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q15",
+    "question": "In honeybees, a queen is diploid and a drone is haploid. Which statement correctly describes the origin of a drone?",
+    "imageUrl": null,
+    "options": [
+      "It develops from a fertilised diploid egg",
+      "It develops from an unfertilised egg by parthenogenesis",
+      "It develops by fusion of two polar nuclei",
+      "It is produced by meiosis of a haploid zygote"
+    ],
+    "correctOption": 1,
+    "explanation": "Honeybees show haplodiploid sex determination. Fertilised eggs develop into diploid females (workers or queens), while unfertilised eggs develop into haploid males called drones by parthenogenesis. A drone produces sperm by mitotic divisions because it is haploid.",
+    "difficulty": "hard",
+    "concept": "Haplodiploid sex determination in honeybees",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q16",
+    "question": "In humans, the sex of the child is determined by the type of sperm that fertilises the ovum. Which explanation is correct?",
+    "imageUrl": "images/principles-of-inheritance-and-variation/PIV-KCET-BIO-2026-Q20.png",
+    "options": [
+      "The ovum carries either X or Y chromosome",
+      "The sperm carries either X or Y chromosome, while the ovum carries X",
+      "The mother contributes the Y chromosome in half of pregnancies",
+      "The father contributes both sex chromosomes to every zygote"
+    ],
+    "correctOption": 1,
+    "explanation": "Human females are XX and produce ova carrying only X chromosomes. Human males are XY and produce approximately equal numbers of X-bearing and Y-bearing sperm. Fertilisation by an X-bearing sperm produces XX, while a Y-bearing sperm produces XY. The diagram shows the expected 1:1 ratio.",
+    "difficulty": "hard",
+    "concept": "XX-XY type of sex determination",
+    "year": 2026,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q17",
+    "question": "A person has 47 chromosomes, including an additional chromosome 21. Which chromosomal condition and broad mechanism are correctly identified?",
+    "imageUrl": null,
+    "options": [
+      "Turner syndrome; loss of one sex chromosome",
+      "Down syndrome; trisomy due to chromosome nondisjunction",
+      "Klinefelter syndrome; XXY constitution",
+      "Sickle-cell anaemia; gene mutation"
+    ],
+    "correctOption": 1,
+    "explanation": "Down syndrome is commonly caused by trisomy 21, giving 47 chromosomes. It usually results from nondisjunction during gamete formation, producing a gamete with an extra chromosome 21. Turner syndrome is typically 45,X; Klinefelter syndrome is typically 47,XXY. Sickle-cell anaemia is a point mutation, not a chromosome-number abnormality.",
+    "difficulty": "hard",
+    "concept": "Aneuploidy; chromosomal disorders",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q18",
+    "question": "Study the pedigree. Filled symbols represent individuals expressing the trait. Which conclusion is justified by the pedigree alone?",
+    "imageUrl": "images/principles-of-inheritance-and-variation/PIV-KCET-BIO-2026-Q18.png",
+    "options": [
+      "The trait must be X-linked recessive",
+      "The trait is transmitted from an affected mother to one child, but the pattern is insufficient to establish a unique inheritance mode",
+      "The trait must be Y-linked",
+      "The trait is certainly mitochondrial"
+    ],
+    "correctOption": 1,
+    "explanation": "The pedigree shows an affected mother, an unaffected father, and both affected and unaffected offspring. This small pedigree is not sufficient to uniquely distinguish among all possible inheritance modes; additional family members and generations are needed. In particular, one affected mother with mixed offspring does not establish mitochondrial inheritance, and the affected daughter makes Y-linkage impossible.",
+    "difficulty": "hard",
+    "concept": "Pedigree interpretation; limits of inference",
+    "year": 2026,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q19",
+    "question": "Which statement about Turner syndrome is correct?",
+    "imageUrl": null,
+    "options": [
+      "It is caused by an extra X chromosome in a male",
+      "It is commonly associated with a 45,X chromosome complement",
+      "It is caused by trisomy of chromosome 21",
+      "It is a single-gene autosomal recessive disorder"
+    ],
+    "correctOption": 1,
+    "explanation": "Turner syndrome is commonly associated with monosomy of the X chromosome, represented as 45,X. Affected individuals are phenotypically female and may show underdeveloped ovaries and other characteristic features. 47,XXY is Klinefelter syndrome, while trisomy 21 causes Down syndrome.",
+    "difficulty": "hard",
+    "concept": "Turner syndrome; sex chromosome aneuploidy",
+    "year": 2026,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q20",
+    "question": "A normal couple has a son with Klinefelter syndrome (47,XXY). Which explanation can account for this condition?",
+    "imageUrl": null,
+    "options": [
+      "A point mutation in the haemoglobin gene",
+      "Nondisjunction of sex chromosomes during gamete formation",
+      "Deletion of chromosome 21",
+      "Crossing over between two autosomes"
+    ],
+    "correctOption": 1,
+    "explanation": "Klinefelter syndrome is typically 47,XXY and results from abnormal segregation (nondisjunction) of sex chromosomes during meiosis in one parent. The resulting gamete carries an extra sex chromosome; fertilisation produces an XXY zygote. It is a numerical chromosomal abnormality, not a single-gene mutation.",
+    "difficulty": "hard",
+    "concept": "Klinefelter syndrome; nondisjunction",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q21",
+    "question": "Sickle-cell anaemia is caused by a single base substitution in the gene coding for the beta chain of haemoglobin. Which amino-acid substitution is characteristic?",
+    "imageUrl": null,
+    "options": [
+      "Valine is replaced by glutamic acid at the sixth position",
+      "Glutamic acid is replaced by valine at the sixth position",
+      "Lysine is replaced by valine at the first position",
+      "Glycine is replaced by alanine at the sixth position"
+    ],
+    "correctOption": 1,
+    "explanation": "Sickle-cell anaemia results from a point mutation in the beta-globin gene. The sixth amino acid of the beta-globin chain changes from glutamic acid to valine due to a single nucleotide substitution in the coding sequence. This alters haemoglobin properties, especially under low-oxygen conditions.",
+    "difficulty": "hard",
+    "concept": "Sickle-cell anaemia; point mutation",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q22",
+    "question": "Which molecular change in the beta-globin gene is associated with sickle-cell anaemia in the coding DNA strand?",
+    "imageUrl": null,
+    "options": [
+      "GAG changes to GTG",
+      "GTG changes to GAG",
+      "UUC changes to UUU",
+      "AUG changes to UAG"
+    ],
+    "correctOption": 0,
+    "explanation": "In the coding DNA strand, the normal codon GAG (coding for glutamic acid) changes to GTG (coding for valine) in the sickle-cell allele. In mRNA, the corresponding codon change is GAG to GUG. This is a missense point mutation.",
+    "difficulty": "hard",
+    "concept": "Molecular basis of sickle-cell anaemia",
+    "year": 2026,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q23",
+    "question": "A trait is controlled by several genes, each contributing a small additive effect. The phenotype shows a continuous range of variation in a population. This is an example of",
+    "imageUrl": null,
+    "options": [
+      "Pleiotropy",
+      "Polygenic inheritance",
+      "Codominance",
+      "Multiple allelism"
+    ],
+    "correctOption": 1,
+    "explanation": "Polygenic inheritance occurs when several genes contribute to a single character, often with additive effects. It commonly produces continuous variation, as in human skin colour. Pleiotropy is the opposite pattern in which one gene influences multiple phenotypic traits.",
+    "difficulty": "hard",
+    "concept": "Polygenic inheritance and quantitative traits",
+    "year": 2026,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q24",
+    "question": "The schematic karyotype shows three copies of chromosome 21. Which term describes this chromosome-number condition?",
+    "imageUrl": "images/principles-of-inheritance-and-variation/PIV-KCET-BIO-2026-Q24.png",
+    "options": [
+      "Monosomy",
+      "Trisomy",
+      "Triploidy",
+      "Polyploidy of the entire genome"
+    ],
+    "correctOption": 1,
+    "explanation": "An individual with three copies of one particular chromosome has a trisomy, a type of aneuploidy. Trisomy 21 is associated with Down syndrome. Triploidy refers to three complete sets of chromosomes, not three copies of a single chromosome.",
+    "difficulty": "hard",
+    "concept": "Aneuploidy versus euploidy; trisomy 21",
+    "year": 2026,
+    "est_time_seconds": 60
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q25",
+    "question": "Which of the following correctly distinguishes aneuploidy from polyploidy?",
+    "imageUrl": null,
+    "options": [
+      "Aneuploidy changes one or a few chromosomes; polyploidy changes the number of complete chromosome sets",
+      "Aneuploidy always affects all chromosome sets; polyploidy affects only one chromosome",
+      "Both terms mean the loss of one chromosome",
+      "Polyploidy occurs only in humans"
+    ],
+    "correctOption": 0,
+    "explanation": "Aneuploidy involves the gain or loss of individual chromosomes, such as 2n+1 or 2n−1. Polyploidy involves one or more additional complete sets of chromosomes, such as 3n or 4n. The distinction is whether the change concerns individual chromosomes or whole sets.",
+    "difficulty": "hard",
+    "concept": "Chromosomal mutations; aneuploidy and polyploidy",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q26",
+    "question": "A gene has two alleles, A and a. In a population, the frequency of A is 0.7 and the frequency of a is 0.3. Under Hardy-Weinberg equilibrium, what is the expected frequency of heterozygotes?",
+    "imageUrl": null,
+    "options": [
+      "0.09",
+      "0.21",
+      "0.42",
+      "0.49"
+    ],
+    "correctOption": 2,
+    "explanation": "Under Hardy-Weinberg equilibrium, $p+q=1$ and genotype frequencies are $p^2+2pq+q^2=1$. Here p = 0.7 and q = 0.3. Heterozygote frequency is $2pq=2(0.7)(0.3)=0.42$. Option C is correct.",
+    "difficulty": "hard",
+    "concept": "Hardy-Weinberg principle; allele and genotype frequencies",
+    "year": 2026,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q27",
+    "question": "A population is in Hardy-Weinberg equilibrium. If the recessive phenotype frequency is 0.16, what fraction of the population is expected to be heterozygous?",
+    "imageUrl": null,
+    "options": [
+      "0.16",
+      "0.24",
+      "0.48",
+      "0.64"
+    ],
+    "correctOption": 2,
+    "explanation": "For a recessive phenotype, $q^2=0.16$, so q = 0.4. Since p+q=1, p = 0.6. The heterozygote frequency is $2pq=2(0.6)(0.4)=0.48$. The answer is option C.",
+    "difficulty": "hard",
+    "concept": "Hardy-Weinberg principle; calculating carrier frequency",
+    "year": 2026,
+    "est_time_seconds": 90
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q28",
+    "question": "Which of the following is NOT one of the conditions required to maintain Hardy-Weinberg equilibrium in an ideal population?",
+    "imageUrl": null,
+    "options": [
+      "Random mating",
+      "No mutation",
+      "No migration or gene flow",
+      "Strong directional natural selection"
+    ],
+    "correctOption": 3,
+    "explanation": "Hardy-Weinberg equilibrium assumes a very large population, random mating, and absence of mutation, migration/gene flow, genetic drift and natural selection. Strong directional selection changes allele frequencies and therefore violates the equilibrium assumptions.",
+    "difficulty": "hard",
+    "concept": "Hardy-Weinberg equilibrium; evolutionary forces",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q29",
+    "question": "A child expresses a recessive genetic disorder. Both parents are phenotypically normal. Which statement about the parents is necessarily true under a fully penetrant, autosomal recessive model with no new mutation?",
+    "imageUrl": null,
+    "options": [
+      "Both parents are homozygous dominant",
+      "At least one parent is affected",
+      "Both parents carry one recessive allele",
+      "The child must be heterozygous"
+    ],
+    "correctOption": 2,
+    "explanation": "An affected child has genotype aa and must receive an a allele from each parent. Since both parents are phenotypically normal under a fully penetrant autosomal recessive model, each must be heterozygous Aa. Thus both parents are carriers.",
+    "difficulty": "hard",
+    "concept": "Autosomal recessive disorders; genotype inference",
+    "year": 2026,
+    "est_time_seconds": 75
+  },
+  {
+    "id": "PIV-KCET-BIO-2026-Q30",
+    "question": "Which statement best captures the relationship between linkage and Mendel's law of independent assortment?",
+    "imageUrl": null,
+    "options": [
+      "Linked genes on the same chromosome always assort independently",
+      "Genes located close together on the same chromosome tend to be inherited together, so they may deviate from independent assortment",
+      "Linkage prevents segregation of alleles at each gene",
+      "Independent assortment occurs only when genes are on the same chromosome"
+    ],
+    "correctOption": 1,
+    "explanation": "Mendel's law of independent assortment applies to genes that assort independently, commonly because they are on different chromosomes or sufficiently far apart on the same chromosome. Genes close together on the same chromosome are linked and tend to be transmitted together. Crossing over can produce recombinants, with lower recombination for genes that are closer together.",
+    "difficulty": "hard",
+    "concept": "Linkage; limits of independent assortment",
+    "year": 2026,
+    "est_time_seconds": 90
+  }
+]

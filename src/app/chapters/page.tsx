@@ -18,6 +18,8 @@ const chapterMeta: Record<
   'determinants': { desc: 'Class 12 Mathematics', questions: 30, difficulty: 'Medium-Hard' },
   'units-and-measurements': { desc: 'Class 11 Physics', questions: 9, difficulty: 'Easy' },
   'human-health-and-disease': { desc: 'Class 12 Biology', questions: 30, difficulty: 'Medium' },
+  'semiconductors-devices-and-circuits': { desc: 'Class 12 Physics', questions: 32, difficulty: 'Medium' },
+  'principles-of-inheritance-and-variation': { desc: 'Class 12 Biology', questions: 30, difficulty: 'Medium' },
 };
 
 export default function ChaptersPage() {
